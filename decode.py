@@ -1,0 +1,7 @@
+import jwt
+from config import ALGORITHM,SECRET_KEY
+
+token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiZm95c2FsIiwiaWQiOjEsImVtYWlsIjoiZm95c2FsQGdtYWlsLmNvbSIsImlzcyI6ImZveXNhbC5jb20iLCJpYXQiOjE3ODIyOTgwODUsImV4cCI6MTc4MjM4NDQ4NX0.TvCBHbWffhfKcOOkyuXvkeTrBXC07e9k092oRPilBmc"
+
+decodeToken=jwt.decode(token,SECRET_KEY,algorithms=ALGORITHM)
+print(decodeToken)
